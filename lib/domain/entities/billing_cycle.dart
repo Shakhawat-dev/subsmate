@@ -1,0 +1,4 @@
+enum BillingCycle {
+  monthly,
+  yearly,
+}
